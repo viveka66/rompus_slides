@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rompus Business Presentation - HL7 Consortium</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .navigation-bar {
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header-logo {
+            height: 40px; /* Adjust height as needed */
+            width: auto;
+        }
+        .nav-placeholder {
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Bar -->
+        <div class="navigation-bar">
+            <div class="nav-controls">
+                <button class="nav-btn" id="prev-btn">‹</button>
+                <span class="slide-counter">
+                    <span id="current-slide">1</span> / <span id="total-slides">7</span>
+                </span>
+                <button class="nav-btn" id="next-btn">›</button>
+            </div>
+            <div class="slide-thumbnails" style="display: none;">
+                <div class="thumbnail active" data-slide="0">1</div>
+                <div class="thumbnail" data-slide="1">2</div>
+                <div class="thumbnail" data-slide="2">3</div>
+                <div class="thumbnail" data-slide="3">4</div>
+                <div class="thumbnail" data-slide="4">5</div>
+                <div class="thumbnail" data-slide="5">6</div>
+                <div class="thumbnail" data-slide="6">7</div>
+            </div>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-container">
+            <!-- Slide 1: Title Slide -->
+            <div class="slide active" data-slide-number="1">
+                <div class="slide-content title-slide">
+                    <h1>Rompus</h1>
+                    <h2>Market Validation & Business Development</h2>
+                    <p class="subtitle">Customer Discovery & HL7 Partnership Strategy</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: Market Problem & Opportunity -->
+            <div class="slide" data-slide-number="2">
+                <div class="slide-content">
+                    <h1>Market Pain Points We've Validated</h1>
+                    <div class="content-grid">
+                        <div class="pain-point">
+                            <div class="accent-indicator"></div>
+                            <p>Prior authorization takes <strong>7-14 days</strong> on average</p>
+                        </div>
+                        <div class="pain-point">
+                            <div class="accent-indicator"></div>
+                            <p>Administrative staff spend <strong>40%</strong> of time on manual documentation</p>
+                        </div>
+                        <div class="pain-point">
+                            <div class="accent-indicator"></div>
+                            <p><strong>$2.3B annual cost</strong> of prior auth delays in oncology</p>
+                        </div>
+                        <div class="pain-point">
+                            <div class="accent-indicator"></div>
+                            <p><strong>95%</strong> of providers use fax/phone for authorizations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Customer Discovery Journey -->
+            <div class="slide" data-slide-number="3">
+                <div class="slide-content">
+                    <h1>NSF I-Corps: From Hypothesis to Validation</h1>
+                    <div class="milestone-container">
+                        <div class="milestone completed">
+                            <div class="milestone-icon">✓</div>
+                            <h3>Phase 1 Completed</h3>
+                            <p>25+ initial customer interviews conducted</p>
+                        </div>
+                        <div class="milestone current">
+                            <div class="milestone-icon">→</div>
+                            <h3>Phase 2 Application Submitted</h3>
+                            <p>100+ customer interviews planned</p>
+                        </div>
+                        <div class="milestone">
+                            <div class="milestone-icon">◯</div>
+                            <h3>Montefiore Einstein Program</h3>
+                            <p>Active startup program participant</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Stakeholder Insights -->
+            <div class="slide" data-slide-number="4">
+                <div class="slide-content">
+                    <h1>Multi-Stakeholder Validation</h1>
+                    <div class="stakeholder-grid">
+                        <div class="stakeholder-group">
+                            <h3>Clinicians</h3>
+                            <p class="role">Physicians, Dosimetrists, Physicists</p>
+                            <ul>
+                                <li>Need centralized protocol library</li>
+                                <li>Want instant conformance checking</li>
+                                <li>Require customizable workflows</li>
+                            </ul>
+                        </div>
+                        <div class="stakeholder-group">
+                            <h3>Billing & Admin</h3>
+                            <p class="role">Administrative & Billing Staff</p>
+                            <ul>
+                                <li>Real-time authorization status critical</li>
+                                <li>One-click submission saves 2-3 hours/patient</li>
+                                <li>Electronic tracking reduces errors</li>
+                            </ul>
+                        </div>
+                        <div class="stakeholder-group">
+                            <h3>Operations & IT</h3>
+                            <p class="role">IT & Operations Leaders</p>
+                            <ul>
+                                <li>FHIR compliance is mandatory</li>
+                                <li>Local data processing for security</li>
+                                <li>Need phased implementation approach</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Business Model -->
+            <div class="slide" data-slide-number="5">
+                <div class="slide-content">
+                    <h1>Revenue Model & Go-to-Market</h1>
+                    <div class="business-model-grid">
+                        <div class="model-section">
+                            <h3>Target Segments</h3>
+                            <div class="segment-list">
+                                <div class="segment">Academic Medical Centers</div>
+                                <div class="segment">Large Hospital Systems</div>
+                                <div class="segment">Radiation Oncology Practices</div>
+                            </div>
+                        </div>
+                        <div class="model-section">
+                            <h3>Revenue Streams</h3>
+                            <div class="revenue-list">
+                                <div class="revenue-item">SaaS subscription per provider</div>
+                                <div class="revenue-item">Implementation services</div>
+                                <div class="revenue-item">Custom integration packages</div>
+                            </div>
+                        </div>
+                        <div class="model-section">
+                            <h3>Go-to-Market Strategy</h3>
+                            <div class="gtm-list">
+                                <div class="gtm-item">Direct sales to health systems</div>
+                                <div class="gtm-item">Partnership with EMR vendors</div>
+                                <div class="gtm-item">Professional society endorsements</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: HL7 Partnership Value -->
+            <div class="slide" data-slide-number="6">
+                <div class="slide-content">
+                    <h1>Strategic Partnership with HL7</h1>
+                    <div class="partnership-container">
+                        <div class="partnership-section">
+                            <h3>Benefits for Both Organizations</h3>
+                            <div class="benefit-grid">
+                                <div class="benefit-item">
+                                    <div class="benefit-icon">🚀</div>
+                                    <p>Standards development acceleration</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <div class="benefit-icon">✓</div>
+                                    <p>Market credibility and validation</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <div class="benefit-icon">🔧</div>
+                                    <p>Technical guidance and best practices</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <div class="benefit-icon">🌐</div>
+                                    <p>Industry network access</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="partnership-section">
+                            <h3>Joint Development Opportunities</h3>
+                            <ul class="opportunity-list">
+                                <li>Co-developed implementation guides</li>
+                                <li>Reference architecture documentation</li>
+                                <li>Joint conference presentations</li>
+                                <li>Standards testing and validation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Next Steps & Call to Action -->
+            <div class="slide" data-slide-number="7">
+                <div class="slide-content">
+                    <h1>Partnership & Implementation Roadmap</h1>
+                    <div class="roadmap-container">
+                        <div class="timeline-section">
+                            <h3>Implementation Timeline</h3>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">Q4 2025</div>
+                                    <p>Phase 2 I-Corps completion</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">Q1 2026</div>
+                                    <p>Pilot site selection</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">Q2 2026</div>
+                                    <p>First commercial deployment</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">Q3 2026</div>
+                                    <p>Multi-site rollout</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cta-section">
+                            <h3>How HL7 Can Participate</h3>
+                            <div class="cta-grid">
+                                <div class="cta-item">HL7 working group participation</div>
+                                <div class="cta-item">Joint standards development</div>
+                                <div class="cta-item">Pilot site collaboration</div>
+                                <div class="cta-item">Market validation partnership</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
